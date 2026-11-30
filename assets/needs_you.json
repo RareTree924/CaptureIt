@@ -47,7 +47,8 @@
       "files": [
         {
           "path": "items/egg.c",
-          "marker": "Placeholder art"
+          "marker": "Placeholder art",
+          "done": true
         },
         {
           "path": "items/goat_milk.c",
